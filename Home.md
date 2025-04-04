@@ -1,4 +1,7 @@
-## Here you can find all of the diffrent guides and other infos that you may require when using our app.
+<h1 align="center"> Manju</h1>
 
-1. [How to setup a personal api client on mangadex.](https://github.com/SortingFarmer/Manju/wiki/How-to-setup-a-personal-api-client-on-mangadex.)
+An open source application to browse mangadex, build from the ground up to feel like mangadex.
 
+## **This wiki contains additional information related to Manju app.**
+
+* [Setting up personal api clients](Setting-up-personal-api-clients)
