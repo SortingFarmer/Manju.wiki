@@ -1,7 +1,5 @@
-# How to Create a Personal API Client for MangaDex
-
 ## Introduction
-This guide will walk you through the process of creating a personal API client for MangaDex. By following these steps, you'll be able to interact with the MangaDex API and integrate its features into your application.
+This guide will walk you through the process of creating a personal API client for MangaDex and signing you into the Manju app.
 
 ---
 
