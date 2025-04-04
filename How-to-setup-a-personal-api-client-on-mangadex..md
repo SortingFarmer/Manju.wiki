@@ -34,9 +34,9 @@ This guide will walk you through the process of creating a personal API client f
 
 ---
 
-## Conclusion
+## Conclusion  
+ Congratulations! You've successfully created a personal API client for MangaDex, signed into your mangadex account on Manju and are now ready to browse Mangadex again from the app.
 
-Congratulations! You've successfully created a personal API client for MangaDex, signed into your mangadex account on Manju and are now ready to browse Mangadex again from the app.
 ---
 
 ## Additional Resources
