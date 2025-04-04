@@ -18,6 +18,8 @@ This guide will walk you through the process of creating a personal API client f
    - **Profile**: Select personal client (if it isn't already).
 3. Click **Create** to finalize the setup.
 
+> _**WARNING**_: When signing out of your mangadex account from the manju app, the api client _**will**_ be deleted.
+
 ---
 
 ## Step 3: Obtain Your Client Credentials
